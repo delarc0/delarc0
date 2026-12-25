@@ -5,8 +5,6 @@
   </picture>
 </a>
 
-I’m Erik. I build tools at [LAB37](https://github.com/LAB37-Media) in Stockholm for the edit suite and the gym floor.
-
 ### [Resolve Whisper](https://github.com/delarc0/resolve-whisper)
 
 “Ska du med på middag ikväll eller har du andra planer?”
