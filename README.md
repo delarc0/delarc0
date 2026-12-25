@@ -39,7 +39,7 @@ Subtitles for DaVinci Resolve Studio, made on your own computer. They land on th
     <source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/delarc0/resolve-whisper/main/docs/timeline-mobile.png">
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/delarc0/resolve-whisper/main/docs/timeline.png">
     <source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/delarc0/resolve-whisper/main/docs/timeline-mobile.gif">
-    <img src="https://raw.githubusercontent.com/delarc0/resolve-whisper/main/docs/timeline.gif" width="100%" alt="A Stockholm ferry at sunset with a Swedish caption. The timeline below shows the same sentence as two long captions and five short ones.">
+    <img src="https://raw.githubusercontent.com/delarc0/resolve-whisper/main/docs/timeline.gif" width="100%" alt="A Stockholm ferry at sunset with a Swedish caption. The timeline below shows the same sentence as two long captions and four short ones.">
   </picture>
 </a>
 
