@@ -13,7 +13,7 @@ I’m Erik. I build tools at [LAB37](https://github.com/LAB37-Media) in Stockhol
 
 That’s two subtitles for a podcast, five for a Reel. Resolve Whisper puts them on an editable track in DaVinci Resolve Studio. The audio stays on your computer.
 
-[Watch both cuts](https://github.com/delarc0/resolve-whisper#resolve-whisper) · [Compare two speech models on 100 Swedish recordings](https://github.com/delarc0/resolve-whisper/tree/main/benchmarks)
+[Play both cuts](https://delarc0.github.io/resolve-whisper/) · [På svenska](https://delarc0.github.io/resolve-whisper/sv/) · [Compare the models on 100 Swedish recordings](https://github.com/delarc0/resolve-whisper/tree/main/benchmarks)
 
 ### [System Monitor](https://github.com/delarc0/system-monitor)
 
