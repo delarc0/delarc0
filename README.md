@@ -5,37 +5,45 @@
   </picture>
 </a>
 
-### [Resolve Whisper](https://github.com/delarc0/resolve-whisper)
-
-“Ska du med på middag ikväll eller har du andra planer?”
-
-That’s two subtitles for a podcast, five for a Reel. Resolve Whisper puts them on an editable track in DaVinci Resolve Studio. The audio stays on your computer.
-
-[Play both cuts](https://delarc0.github.io/resolve-whisper/) · [På svenska](https://delarc0.github.io/resolve-whisper/sv/) · [Compare the models on 100 Swedish recordings](https://github.com/delarc0/resolve-whisper/tree/main/benchmarks)
-
 ### [System Monitor](https://github.com/delarc0/system-monitor)
+
+CPU, GPU and memory in your Mac’s menu bar. Click to see which apps are busiest and how much of your weekly Claude Code and Codex limits you’ve used.
+
+[Download for Mac](https://github.com/delarc0/system-monitor/releases/latest)
 
 <a href="https://github.com/delarc0/system-monitor">
   <picture>
-    <source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/delarc0/delarc0/main/images/system-monitor-mobile.png">
-    <img src="images/system-monitor.png" alt="System Monitor in the Mac menu bar, with CPU, GPU and memory on the same timeline">
+    <source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/delarc0/system-monitor/main/docs/system-monitor-mobile.png">
+    <img src="https://raw.githubusercontent.com/delarc0/system-monitor/main/docs/system-monitor.png" width="100%" alt="The System Monitor panel in light and dark, with CPU, GPU and memory graphs, Claude Code and Codex limits and the five busiest apps.">
   </picture>
 </a>
 
-When the GPU jumped from idle to 91%, the CPU was at 15%. In the app, hover over a spike to see what the other readings were at that moment.
-
-[Download for Mac](https://github.com/delarc0/system-monitor/releases/latest) · [See the full panel on main](https://github.com/delarc0/system-monitor#system-monitor)
-
 ### [Progg Timer](https://github.com/LAB37-Media/progg-timer)
 
-The workout is inside the PNG. Drop it on the timer and you can change the stations, preview the first rotation or start the class.
+A free gym timer for your phone or the screen in class. Save a workout as a PNG and send it. Whoever gets it can open it in the timer and start.
 
-[![A workout card opens in Progg Timer and four groups change stations](https://raw.githubusercontent.com/LAB37-Media/progg-timer/main/examples/Load-a-workout.gif)](https://timer.progg.app/#gym1=%5B%22Stations%22%2C%22Engine%20circuit%22%2C60%2C20%2C2%2C10%2C%5B%22SkiErg%22%2C%22Row%22%2C%22Sled%20push%22%2C%22Wall%20balls%22%5D%5D)
+[Open the timer](https://timer.progg.app/)
 
-[Try the class](https://timer.progg.app/#gym1=%5B%22Stations%22%2C%22Engine%20circuit%22%2C60%2C20%2C2%2C10%2C%5B%22SkiErg%22%2C%22Row%22%2C%22Sled%20push%22%2C%22Wall%20balls%22%5D%5D) · [Download the card](https://github.com/LAB37-Media/progg-timer/releases/latest/download/Engine-circuit.png) · [See how the PNG works](https://github.com/LAB37-Media/progg-timer/blob/main/source/workout.js)
+<a href="https://github.com/LAB37-Media/progg-timer">
+  <img src="https://raw.githubusercontent.com/LAB37-Media/progg-timer/main/examples/Room.png" width="100%" alt="Progg Timer on a gym wall. Twenty seconds of rest are left and four groups see their next station.">
+</a>
 
-### [Claude Skin](https://github.com/delarc0/claude-skin)
+### [Resolve Whisper](https://github.com/delarc0/resolve-whisper)
 
-Change the colours in Claude for Mac. Claude Skin checks the text contrast before applying the theme.
+Subtitles for DaVinci Resolve Studio, made on your own computer. They land on the timeline as normal captions you can edit. Swedish has its own speech model.
 
-[lab37.io](https://lab37.io/)
+[Play the demo with sound](https://delarc0.github.io/resolve-whisper/)
+
+<a href="https://github.com/delarc0/resolve-whisper">
+  <picture>
+    <source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/delarc0/resolve-whisper/main/docs/timeline-mobile.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/delarc0/resolve-whisper/main/docs/timeline.png">
+    <source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/delarc0/resolve-whisper/main/docs/timeline-mobile.gif">
+    <img src="https://raw.githubusercontent.com/delarc0/resolve-whisper/main/docs/timeline.gif" width="100%" alt="A Stockholm ferry at sunset with a Swedish caption. The timeline below shows the same sentence as two long captions and five short ones.">
+  </picture>
+</a>
+
+### More
+
+- [Portfolio starter](https://github.com/LAB37-Media/portfolio-starter), an Astro site for photographers and filmmakers
+- [Claude Skin](https://github.com/delarc0/claude-skin), your own colours in the Claude app for Mac
