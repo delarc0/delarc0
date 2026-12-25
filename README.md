@@ -18,6 +18,18 @@ CPU, GPU and memory in your Mac’s menu bar. Click to see which apps are busies
   </picture>
 </a>
 
+### [SharePath](https://github.com/delarc0/sharepath)
+
+See whether your Mac is using Ethernet or Wi-Fi for your NAS. SharePath also warns you when a share comes back at a different path after you reconnect.
+
+[Try the demo](https://delarc0.github.io/sharepath/) · [Download for Mac](https://github.com/delarc0/sharepath/releases/latest)
+
+<p align="center">
+  <a href="https://delarc0.github.io/sharepath/#traffic"><img src="https://raw.githubusercontent.com/delarc0/sharepath/v0.1.1/Docs/Images/traffic.png" width="360" alt="SharePath showing four active Ethernet channels and one inactive Wi-Fi channel."></a>
+  &nbsp;
+  <a href="https://delarc0.github.io/sharepath/#moved"><img src="https://raw.githubusercontent.com/delarc0/sharepath/v0.1.1/Docs/Images/moved.png" width="360" alt="SharePath showing a sample moved SMB share."></a>
+</p>
+
 ### [Progg Timer](https://github.com/LAB37-Media/progg-timer)
 
 A free gym timer for your phone or the screen in class. Save a workout as a PNG and send it. Whoever gets it can open it in the timer and start.
