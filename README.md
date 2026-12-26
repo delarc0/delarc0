@@ -7,14 +7,14 @@
 
 ### [System Monitor](https://github.com/delarc0/system-monitor)
 
-CPU, GPU and memory in your Mac’s menu bar. Click to see which apps are busiest and how much of your weekly Claude Code and Codex limits you’ve used.
+Track CPU, GPU and memory in your Mac’s menu bar. Click to see which apps are busiest, how much disk space is left and what’s moving over the network. Weekly Claude Code and Codex limits appear automatically when available.
 
 [Download for Mac](https://github.com/delarc0/system-monitor/releases/latest)
 
 <a href="https://github.com/delarc0/system-monitor">
   <picture>
     <source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/delarc0/system-monitor/main/docs/system-monitor-mobile.png">
-    <img src="https://raw.githubusercontent.com/delarc0/system-monitor/main/docs/system-monitor.png" width="100%" alt="The System Monitor panel in light and dark, with CPU, GPU and memory graphs, Claude Code and Codex limits and the five busiest apps.">
+    <img src="https://raw.githubusercontent.com/delarc0/system-monitor/main/docs/system-monitor.png" width="100%" alt="The System Monitor panel in light and dark. CPU, GPU and memory each have a two-minute graph, with the three busiest apps and weekly Claude and Codex meters below.">
   </picture>
 </a>
 
@@ -57,5 +57,5 @@ Subtitles for DaVinci Resolve Studio, made on your own computer. They land on th
 
 ### More
 
-- [Portfolio starter](https://github.com/LAB37-Media/portfolio-starter), an Astro site for photographers and filmmakers
+- [Phase](https://github.com/LAB37-Media/phase), an Astro portfolio for photographers and filmmakers
 - [Claude Skin](https://github.com/delarc0/claude-skin), your own colours in the Claude app for Mac
